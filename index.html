@@ -174,12 +174,16 @@ textarea{min-height:88px}
               add jamesgareh-ctrl.github.io
       Leave it empty and the app still works, saving locally only.
    ============================================================ */
-const FIREBASE_CONFIG = {
-  // apiKey: "",
-  // authDomain: "",
-  // projectId: "",
-  // appId: ""
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCNViWEatdBaGThUOpbGXsh44FJghfp5aI",
+  authDomain: "mystory-cb7ae.firebaseapp.com",
+  projectId: "mystory-cb7ae",
+  storageBucket: "mystory-cb7ae.firebasestorage.app",
+  messagingSenderId: "899122341462",
+  appId: "1:899122341462:web:477ed29840365d607b7df7"
 };
+
 
 const HAS_FB = !!FIREBASE_CONFIG.apiKey;
 let fb = null;
