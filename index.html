@@ -131,6 +131,7 @@ textarea{min-height:88px}
   .mobile-head{display:block}
 }
 .mobile-head{display:none;padding:20px 20px 0}
+@media (max-width:860px){ .mobile-head{display:block} }
 .mobile-head h1{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;margin:0;color:var(--corten-deep);letter-spacing:.02em}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -175,7 +176,7 @@ textarea{min-height:88px}
       Leave it empty and the app still works, saving locally only.
    ============================================================ */
 
-const firebaseConfig = {
+const FIREBASE_CONFIG = {
   apiKey: "AIzaSyCNViWEatdBaGThUOpbGXsh44FJghfp5aI",
   authDomain: "mystory-cb7ae.firebaseapp.com",
   projectId: "mystory-cb7ae",
